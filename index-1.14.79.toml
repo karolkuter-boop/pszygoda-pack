@@ -255,8 +255,8 @@ hash = "8083e49b94eb72deca40e87757359cfaceef8d1f6a1a07c82f9e8bc9285eb5f2"
 metafile = true
 
 [[files]]
-file = "mods/pszygoda-1.14.124.jar"
-hash = "d22b398112b14383113e18f2ea6879fcb3d34be3a92e0ba1c5098ef744357b42"
+file = "mods/pszygoda-1.14.127.jar"
+hash = "5e8fc860f209a0b9036833853ac64a40bed39d3d2ddbf7c9bea23bcb588e2b17"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
